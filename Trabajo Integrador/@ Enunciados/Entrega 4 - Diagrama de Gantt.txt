@@ -1,0 +1,9 @@
+Entrega 4 - Diagrama de Gantt
+Requisitos de finalización
+Apertura jueves, 5 de noviembre de 2026, 0000
+Cierre viernes, 6 de noviembre de 2026, 2359
+En la presente entrega deberán subir un archivo pdf donde se detallen los integrantes del grupo, una exportación del diagrama de Gantt que realizaron (o link al diagrama en caso de que sea más legible directamente en la herramienta que usaron), más  una descripción del mismo con aclaraciones en caso de ser necesario para mayor entendimiento de quien corrige.
+
+Además deberán realizar la comparación entre la estimación entregada la entrega pasada y lo que realmente les llevó desarrollar la etapa 4. Y junto con esto, la estimación de lo que les llevaría realizar las tareas necesarias para la entrega 5.
+
+Saludos, La Cátedra.

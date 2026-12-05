@@ -1,0 +1,5 @@
+Entrega 2 - Estimación de tareas
+Requisitos de finalización
+Apertura: jueves, 1 de octubre de 2026, 00:00
+Cierre: viernes, 2 de octubre de 2026, 23:59
+En la presente entrega deberán subir un archivo pdf donde se detallen los integrantes del grupo y el grooming de las tareas que hayan ejecutado en esta etapa, más el listado y estimaciones de las tareas que realizarán en la etapa siguiente.

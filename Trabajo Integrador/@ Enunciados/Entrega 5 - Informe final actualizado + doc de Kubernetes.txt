@@ -1,0 +1,19 @@
+Entrega 5 - Informe final actualizado + doc de Kubernetes
+Requisitos de finalización
+Apertura: jueves, 19 de noviembre de 2026, 00:00
+Cierre: viernes, 20 de noviembre de 2026, 23:59
+En la presente entrega deberán subir un archivo pdf donde se detallen los integrantes del grupo, y un informe documentando todos los puntos que contiene la aplicación que deberán desarrollar de manera completa para el coloquio final, de acuerdo al enunciado propuesto.
+
+Los puntos a contener en el mismo, de mínima deberán ser los siguientes:
+
+1. el modelo de proceso con su descripción (con los cambios agregados, conectores, etc)
+
+2. Descripción de la aplicación web (formularios que la componen, Casos de Uso de los formularios, API propia, arquitectura, modelo de la BD)
+
+3. API del cloud (métodos, descripción)
+
+4. Módulo de consultas gerenciales (consultas que lo componen, datos que retornan)
+
+5. Módulo de kubernetes (si optaron por esta parte del trabajo. Descripción general de los componentes)
+
+6. Gráfico de la arquitectura general y comunicación entre los componentes

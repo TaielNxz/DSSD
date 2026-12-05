@@ -1,0 +1,11 @@
+Entrega etapa 1
+Requisitos de finalización
+Apertura: viernes, 11 de septiembre de 2026, 00:00
+Cierre: viernes, 11 de septiembre de 2026, 22:00
+Deberán entregar un documento con un máximo de 4 páginas que contenga:
+
+-Diagramas de proceso modelados, con una explicación textual del flujo y lo que contiene cada una de las actividades
+
+-Detalle del grooming de la etapa actual, con el listado de tareas y la duración detallada de cada una
+
+-Estimación del grooming para la etapa 2, con la duración estimada para cada tarea.
