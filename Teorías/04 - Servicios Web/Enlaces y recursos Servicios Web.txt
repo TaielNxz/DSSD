@@ -1,0 +1,26 @@
+================== Enlaces para probar wsdl ==================
+https://www.soapui.org (SoapUI)
+
+http://www.dneonline.com/calculator.asmx?WSDL
+
+http://webservices.oorsprong.org/websamples.countryinfo/CountryInfoService.wso?WSDL
+
+http://www.ecubicle.net/iptocountry.asmx?wsdl
+
+
+================== Bibliografía REST ==================
+https://www.restapitutorial.com
+
+https://restfulapi.net
+
+
+================== Enlaces GraphQL ==================
+https://graphql.org
+
+https://spec.graphql.org
+
+https://www.graphql-js.org/docs/running-an-express-graphql-server/
+
+https://studio.apollographql.com/sandbox/explorer
+
+https://swapi-graphql.netlify.app
